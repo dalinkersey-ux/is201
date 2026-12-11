@@ -1,0 +1,73 @@
+body {
+    background-color: navy;
+    color: white;
+    font-family: Verdana, sans-serif;
+    text-align: center;
+}
+
+.movies-photo {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 20px;
+}
+
+.intro-section,
+.movie-list-section,
+.tableau-section,
+.video-section {
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 24px;
+    background-color: #1c1c70;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+ol {
+    display: table;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.tableauPlaceholder {
+    width: 1000px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+.video-section iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.games-button {
+    display: inline-block;
+    margin: 0 auto 28px;
+    padding: 12px 18px;
+    border: 1px solid white;
+    border-radius: 4px;
+    background-color: white;
+    color: navy;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.games-button:hover {
+    background-color: #e8edf5;
+}
+
+.go-back-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    padding: 12px 18px;
+    background-color: white;
+    color: navy;
+    border: 1px solid navy;
+    text-decoration: none;
+}
